@@ -1,61 +1,67 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-18",
   "kind": "期货结算价",
   "unit": "美元/桶",
   "market": {
     "brent": {
-      "date": "2026-12-15",
-      "price": 83.17,
-      "change": -1.61,
-      "percent": -1.90,
+      "date": "2026-12-18",
+      "price": 90.02,
+      "change": 0.36,
+      "percent": 0.40,
       "contract": "2027年2月",
       "symbol": "BRNG27",
       "venue": "ICE Futures Europe",
       "source": "新华社",
-      "url": "https://www.xinhuanet.com/fortune/20261216/65534352df49485ab81495c548093907/c.html",
-      "previousSettlement": 84.78,
+      "url": "https://www.news.cn/fortune/20261219/cc26cf94a70f421a84ac43a480ff6015/c.html",
+      "previousSettlement": 89.66,
       "historySource": "市況研究社 · ICE 布伦特 2027 年 2 月合约每日结算价、新华社及财联社",
       "historyUrl": "https://www.shikyo.biz/brent_crude.htm",
       "history": [
-        {"date": "2026-12-02", "price": 95.33},
-        {"date": "2026-12-03", "price": 92.94},
-        {"date": "2026-12-04", "price": 91.63},
         {"date": "2026-12-07", "price": 89.89},
         {"date": "2026-12-08", "price": 90.75},
         {"date": "2026-12-09", "price": 89.70},
         {"date": "2026-12-10", "price": 90.18},
         {"date": "2026-12-11", "price": 84.77},
         {"date": "2026-12-14", "price": 84.78},
-        {"date": "2026-12-15", "price": 83.17}
+        {"date": "2026-12-15", "price": 83.17},
+        {"date": "2026-12-16", "price": 86.18},
+        {"date": "2026-12-17", "price": 89.66},
+        {"date": "2026-12-18", "price": 90.02}
       ],
-      "previousUrl": "https://www.news.cn/fortune/20261215/74fbc595155f4e3cac867af72de3989e/c.html"
+      "previousUrl": "https://www.news.cn/world/20261218/05c7a2fba0d342f7940c6822fbb834c9/c.html",
+      "historyUrls": [
+        "https://www.news.cn/fortune/20261217/b0f8035da8c14a749f57a1911f93ec3e/c.html"
+      ]
     },
     "wti": {
-      "date": "2026-12-15",
-      "price": 76.08,
-      "change": -1.44,
-      "percent": -1.86,
+      "date": "2026-12-18",
+      "price": 81.25,
+      "change": -0.26,
+      "percent": -0.32,
       "contract": "2027年1月",
       "symbol": "CLF27",
       "venue": "NYMEX",
       "source": "新华社",
-      "url": "https://www.xinhuanet.com/fortune/20261216/65534352df49485ab81495c548093907/c.html",
-      "previousSettlement": 77.52,
+      "url": "https://www.news.cn/fortune/20261219/cc26cf94a70f421a84ac43a480ff6015/c.html",
+      "previousSettlement": 81.51,
       "historySource": "Yahoo Finance · NYMEX 2027 年 1 月合约历史行情、新华社、财联社及 Schneider Electric",
       "historyUrl": "https://finance.yahoo.com/quote/CLF27.NYM/history/",
-      "previousUrl": "https://www.news.cn/fortune/20261215/74fbc595155f4e3cac867af72de3989e/c.html",
+      "previousUrl": "https://www.news.cn/world/20261218/05c7a2fba0d342f7940c6822fbb834c9/c.html",
       "holidayUrl": "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/thanksgiving-holiday-settlement-times-2026.pdf",
       "history": [
-        {"date": "2026-12-02", "price": 86.99},
-        {"date": "2026-12-03", "price": 84.36},
-        {"date": "2026-12-04", "price": 83.15},
         {"date": "2026-12-07", "price": 81.59},
         {"date": "2026-12-08", "price": 82.29},
         {"date": "2026-12-09", "price": 82.01},
         {"date": "2026-12-10", "price": 81.91},
         {"date": "2026-12-11", "price": 77.20},
         {"date": "2026-12-14", "price": 77.52},
-        {"date": "2026-12-15", "price": 76.08}
+        {"date": "2026-12-15", "price": 76.08},
+        {"date": "2026-12-16", "price": 78.34},
+        {"date": "2026-12-17", "price": 81.51},
+        {"date": "2026-12-18", "price": 81.25}
+      ],
+      "historyUrls": [
+        "https://www.news.cn/fortune/20261217/b0f8035da8c14a749f57a1911f93ec3e/c.html"
       ]
     }
   }
